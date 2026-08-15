@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dragon's Reach — a fully procedural Spyro-style platformer</title>
+    <meta
+      name="description"
+      content="A fully procedural Spyro-style 3D platformer in Three.js. Every restart generates an entirely new realm. Built from a single prompt by Claude Opus 5."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Absolute URLs: link unfurlers do not resolve relative paths. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dragon's Reach" />
+    <meta
+      property="og:description"
+      content="A fully procedural Spyro-style 3D platformer in Three.js — built from a single prompt."
+    />
+    <meta
+      property="og:image"
+      content="https://jaydemks.github.io/ImADragon_onepromptcode_game/social-preview.png"
+    />
+    <meta property="og:url" content="https://jaydemks.github.io/ImADragon_onepromptcode_game/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0; padding: 0; height: 100%; overflow: hidden;
+        background: #0a0d18; color: #fff;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      #game { display: block; width: 100vw; height: 100vh; outline: none; touch-action: none; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" tabindex="0"></canvas>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

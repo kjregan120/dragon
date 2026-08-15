@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# Screenshot harness output. Curated stills live in docs/media/ instead —
+# shots/ is regenerated on every run and would bloat the repo.
+shots/
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
