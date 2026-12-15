@@ -6,7 +6,7 @@
 
 **A fully procedural Spyro-style 3D platformer in Three.js — built from a single prompt.**
 
-[**▶ Play it in your browser**](https://jaydemks.github.io/ImADragon_onepromptcode_game/) · [Read the prompt](PROMPT.md) · [Module contracts](CONTRACTS.md)
+[**▶ Play it in your browser**](https://dragon.zerosparse.com) · [Read the prompt](PROMPT.md) · [Module contracts](CONTRACTS.md)
 
 [![Deploy](https://github.com/jaydemks/ImADragon_onepromptcode_game/actions/workflows/deploy.yml/badge.svg)](https://github.com/jaydemks/ImADragon_onepromptcode_game/actions/workflows/deploy.yml)
 ![Three.js](https://img.shields.io/badge/three.js-r180-000?logo=three.js&logoColor=white)
